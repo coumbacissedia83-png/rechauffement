@@ -1,0 +1,124 @@
+# ========== Unity Generated Folders ==========
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# ========== Memory Captures ==========
+
+MemoryCaptures/
+
+# ========== Asset Import Pipeline ==========
+
+# Ignore cache server artifacts
+
+Assets/AssetStoreTools*
+
+# ========== Visual Studio / Rider ==========
+
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Rider
+
+.idea/
+
+# VSCode
+
+.vscode/
+
+# ========== OS Files ==========
+
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========== Unity Meta Files ==========
+
+# IMPORTANT: Do NOT ignore meta files
+
+# They are required for Unity to track assets correctly
+
+# ========== Crash Reports ==========
+
+sysinfo.txt
+
+# ========== Builds ==========
+
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.ipa
+
+# ========== Addressables ==========
+
+ServerData/
+
+# ========== Temporary files ==========
+
+*.log
+*.bak
+*.swp
+*~
+
+# ========== JetBrains Rider ==========
+
+.idea/
+
+# ========== Collaborate / PlasticSCM ==========
+
+.collabignore
+.collab/
+plastic.workspace
+
+# ========== IL2CPP ==========
+
+il2cppOutput/
+
+# ========== Profiling ==========
+
+*.psess
+*.vsp
+*.vspx
+
+# ========== Android ==========
+
+.gradle/
+
+# keystore files (optionnel selon ton workflow)
+
+*.keystore
+*.jks
+
+# ========== iOS ==========
+
+DerivedData/
+
+# ========== WebGL ==========
+
+*.symbols.json
+
+# ========== Cache ==========
+
+.cache/
+
+# ========== StreamingAssets (optionnel) ==========
+
+# Si tu génères des fichiers dynamiques
+Assets/StreamingAssets/*
