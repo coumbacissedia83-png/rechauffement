@@ -121,4 +121,4 @@ DerivedData/
 # ========== StreamingAssets (optionnel) ==========
 
 # Si tu génères des fichiers dynamiques
-Assets/StreamingAssets/*
+#Assets/StreamingAssets/*
